@@ -23,6 +23,10 @@ async def on_message(message):
     if message.author == bot.user:
         return
 
+    if "https://tenor.com/view/creepypasta-smile-dog-creepy-scary-dog-gif-15851286" in message.content.lower():
+        await message.delete()
+        await message.channel.send(f"{message.author.mention} - bad kitty >:(")
+
     await bot.process_commands(message)
 
 # !hello
