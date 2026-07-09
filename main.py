@@ -22,8 +22,13 @@ async def on_ready():
 async def on_message(message):
     if message.author == bot.user:
         return
+    
+    text1 = "smile-dog"
+    text2 = "smile_dog"
+    text3 = "smile dog"
+    text4 = "creepypasta"
 
-    if "https://tenor.com/view/creepypasta-smile-dog-creepy-scary-dog-gif-15851286" in message.content.lower():
+    if (text1 in message.content.lower()) | (text2 in message.content.lower()) | (text3 in message.content.lower()) | (text4 in message.content.lower()):
         await message.delete()
         await message.channel.send(f"{message.author.mention} - bad kitty >:(")
 
